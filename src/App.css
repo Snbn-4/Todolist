@@ -1,0 +1,123 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* App wrapper */
+.app {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+.app h1 {
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e2a38;
+}
+
+.app h1 svg {
+  margin-right: 10px;
+}
+
+/* Controls (search + add task) */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.controls input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  flex: 1;
+  min-width: 180px;
+}
+
+.controls input[type="file"] {
+  font-size: 14px;
+}
+
+.controls button {
+  padding: 8px 16px;
+  background: #1890ff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.controls button:hover {
+  background: #40a9ff;
+}
+
+/* Board layout */
+.board {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Column */
+.column {
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  flex: 1;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  min-height: 300px;
+}
+
+.column h2 {
+  margin: 0 0 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+/* Empty state */
+.column p {
+  color: #aaa;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Task card */
+.task {
+  background: #fdfdfd;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: grab;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.task:active {
+  cursor: grabbing;
+}
+
+.task:hover {
+  background: #f1faff;
+  transform: scale(1.02);
+}
+
+/* Highlight on drag */
+.column.droppable-hover {
+  background: #e6f7ff;
+  border: 2px dashed #1890ff;
+}
